@@ -1,5 +1,3 @@
-<h1 align="center">CONSULT | cosu</h1>
-
 Welcome to the wiki section of CONSULT!
 Here, you will find all kind of things, you may want to know.
 It is also good for deepening the already existing knowledge, for those who do not regularly look into the changelogs of the releases, for example.

@@ -22,6 +22,5 @@ the to be displayed string:
 **Lets go through it step by step:**
 * Although **_"name"_** is defined, it is currently not really used by CONSULT. But it can be usefull to identify your widget, if you want it to modify during runtime somehow.
 * The given function under **_"func"_**, cannot accept arguments. It will be executed by CONSULT, if it gets clicked or the key gets pressed.
-arguments.
-* **_"color"_** is the color for the widget. It is important that you keep the given color in shades of grey for non-advanced PCs! **Otherwise, whose will crash!** _(In the example we use a conditional type based value to pretend this)_
+* **_"color"_** is the color for the widget. It is important that you keep the given color in shades of grey for non-advanced PCs! **Otherwise, whose will crash!** _(In the example we use a conditional type based value to pretend this.)_
 * **_"shortcut"_** uses a value from the keys API. But here, because we want the end user be able to customize the key, a diversion is made via `cosuConf.tKeyboard`.

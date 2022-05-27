@@ -5,11 +5,11 @@ Widgets
 Widgets are small _icons_  that sit in the upper right corner.
 They can be clicked on or a defined key can be used to perform an action.
 To create one, you only need to add the following table in 'tWidgets' under
-the following table:
+the to be displayed string:
 ```lua
 [":)"] = {
 	["name"]      = "send happy message",
-	["colour"]    = term.isColor() and colors.purple or colors.white,
+	["color"]    = term.isColor() and colors.purple or colors.white,
 	["func"]      = function()
 		local side = "top"
 		rednet.open(side)

@@ -9,7 +9,7 @@ the to be displayed string:
 ```lua
 [":)"] = {
 	["name"]      = "send happy message",
-	["color"]    = term.isColor() and colors.purple or colors.white,
+	["color"]     = term.isColor() and colors.purple or colors.white,
 	["func"]      = function()
 		local side = "top"
 		rednet.open(side)

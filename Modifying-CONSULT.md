@@ -16,7 +16,7 @@ the to be displayed string:
 		rednet.send(1337, "You are great!")
 		rednet.close(side)
 	end,
-	["shourtcut"] = cosuConf.tKeyboard.sendRednetMessage
+	["shortcut"] = cosuConf.tKeyboard.sendRednetMessage
 }
 ```
 **Lets go through it step by step:**
